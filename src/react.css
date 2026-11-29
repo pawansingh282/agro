@@ -23,4 +23,5 @@ html,body,#root{max-width:100%;overflow-x:hidden}@media(max-width:768px){.site-h
 a.primary {
     width: auto!important;
 }
+.site-footer .footer-logo .brand{width:160px!important;min-width:160px!important;height:82px!important}.site-footer .footer-logo .brand img{width:160px!important;height:auto!important;max-width:none;object-fit:contain}@media(max-width:768px){.site-footer .footer-logo .brand{width:120px!important;min-width:120px!important;height:60px!important}.site-footer .footer-logo .brand img{width:120px!important}}
 @media(min-width:1201px){.customer-connect-inner{grid-template-columns:340px minmax(700px,950px);justify-content:center;gap:34px;max-width:1324px}.customer-quote{width:100%}}
